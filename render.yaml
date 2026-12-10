@@ -1,0 +1,22 @@
+version: "3.9"
+
+# Render / Railway-style free-tier deployment.
+#   https://render.com  ->  New -> Web Service -> connect repo -> Deploy
+#
+# One worker on purpose: a night's state must never be split across
+# processes.  The service is fully async, so a single worker handles the
+# grader's concurrency.
+
+services:
+  - type: web
+    name: night-watch
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn nightwatch.app:app --host 0.0.0.0 --port $PORT --workers 1 --timeout-keep-alive 30 --no-access-log
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PYTHONDONTWRITEBYTECODE
+        value: "1"
