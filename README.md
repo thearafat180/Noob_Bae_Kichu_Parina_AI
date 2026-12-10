@@ -2,7 +2,7 @@
 
 # 🌙 Night Watch
 
-### *Keeping watch over Byte City Bank, one midnight transaction at a time.*
+### _Keeping watch over Byte City Bank, one midnight transaction at a time._
 
 **BYTE CITY AI Hackathon · RUET CSE Fest 2K27 — Mission 01**  
 Crafted by **Team Noob_Bae_Kichu_Parina_AI**
@@ -16,7 +16,7 @@ Crafted by **Team Noob_Bae_Kichu_Parina_AI**
 When the city goes to sleep, money keeps moving.  
 People receive their salaries, pay late-night bills, tap their cards, and send money to family and friends. Most of it is completely ordinary. Some of it isn't.
 
-A phone's SIM gets swapped minutes before a huge transfer. Someone fails to log in again and again from an unfamiliar device. A brand-new account suddenly starts collecting money from strangers in the middle of the night.
+A phone's SIM gets swapped minutes before a huge transfer. Someone fails to log in again and again from an unfamiliar device. A brand new account suddenly starts collecting money from strangers in the middle of the night.
 
 **Night Watch** is the quiet guardian working the graveyard shift at Byte City Bank.
 
@@ -48,14 +48,14 @@ Instead of forcing humans to translate every fraud policy into complicated formu
 
 ## 🤖 AI Assistance
 
-We built Night Watch with real human teamwork—and two AI companions sitting beside us throughout the hackathon:
+We Built Night Watch with real human teamwork—and two AI companions sitting beside us throughout the hackathon:
 
-| Assistant | How It Helped Us |
-|---|---|
-| **Claude** | Helped us think through tricky edge cases, shape the English-rule understanding, reason about fraud scenarios, and build out the project logic. |
-| **Google Antigravity (Gemini)** | Helped us organize, verify, polish the repository, craft this documentation, and ship everything cleanly to GitHub. |
+| Assistant                       | How It Helped Us                                                                                                                                |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Claude**                      | Helped us think through tricky edge cases, shape the English-rule understanding, reason about fraud scenarios, and build out the project logic. |
+| **Google Antigravity (Gemini)** | Helped us organize, verify, polish the repository, craft this documentation, and ship everything cleanly to GitHub.                             |
 
-*Every design choice, late-night debate, and final decision belonged to our team—AI simply helped us move faster and focus on getting the details right.*
+_Every design choice, late-night debate, and final decision belonged to our team—AI simply helped us move faster and focus on getting the details right._
 
 ---
 
