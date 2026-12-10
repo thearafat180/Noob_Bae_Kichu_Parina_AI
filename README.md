@@ -1,0 +1,1 @@
+# Noob_Bae_Kichu_Parina_AI
